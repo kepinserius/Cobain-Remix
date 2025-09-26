@@ -1,0 +1,68 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.test
+
+# Build outputs
+build/
+public/build/
+
+# Cache
+.cache/
+.vite/
+.temp/
+.nyc_output/
+coverage/
+
+# Remix specific
+.DS_Store
+.remix/
+
+# TypeScript
+*.tsbuildinfo
+*.log
+
+# Prisma
+prisma/migrations/
+prisma/schema.db
+prisma/seed.ts
+
+# Editor specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS specific
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+.CFUserTextEncoding
+
+# Sensitive files
+secrets/
+config/secrets.yml
+config/secrets.yaml
+
+# Database
+*.db
+*.db-journal
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Process
+node_modules/.prisma/client/
+
+# Prisma generated files (if any)
+prisma/schema.prisma.backup
